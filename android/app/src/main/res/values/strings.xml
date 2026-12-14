@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mi Fiado</string>
+    <string name="title_activity_main">Mi Fiado</string>
+    <string name="package_name">mx.mifiado.app</string>
+    <string name="custom_url_scheme">mx.mifiado.app</string>
+</resources>
