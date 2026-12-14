@@ -17,6 +17,11 @@
 
 
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/mi_fiado_cream</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/mi_fiado_splash_icon</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/mi_fiado_green</item>
+        <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
+        <item name="android:windowBackground">@drawable/splash</item>
         <item name="android:background">@drawable/splash</item>
     </style>
 </resources>

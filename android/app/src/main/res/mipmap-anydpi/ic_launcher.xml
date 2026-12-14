@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="@color/mi_fiado_green" android:pathData="M0,0h108v108h-108z" />
+    <path android:fillColor="@color/mi_fiado_paper" android:pathData="M28,20h37l13,13v55H28z" />
+    <path android:fillColor="@android:color/transparent" android:pathData="M37,39h27M37,49h31M37,59h13" android:strokeColor="@color/mi_fiado_green" android:strokeWidth="4" android:strokeLineCap="round" />
+    <path android:fillColor="@color/mi_fiado_mint" android:pathData="M67,51a17,17 0,1 0,0 34a17,17 0,1 0,0 -34z" />
+    <path android:fillColor="@android:color/transparent" android:pathData="M72,58c-2,-3 -10,-3 -10,2c0,5 11,4 11,10c0,6 -9,8 -13,3M67,55v27" android:strokeColor="@color/mi_fiado_green" android:strokeWidth="2.8" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>
